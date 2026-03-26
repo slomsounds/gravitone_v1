@@ -1,0 +1,384 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		"10A71FDB-9A28-428B-A7D9-A9707CB29ADA" /* ofxBaseGui.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "7754ACDF-2BEA-497D-B6F5-5DD7ABF9BE2E" /* ofxBaseGui.cpp */; };
+		"31CA66EB-9D2E-44A3-B95B-4C965690DB10" /* ofxSliderGroup.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "96510092-F528-4C75-8C39-E3236240F438" /* ofxSliderGroup.cpp */; };
+		"34C5F669-745F-4DC5-A5F4-1223CC6CB8D5" /* ofxGuiGroup.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "D1673DC3-39B3-4014-BBB3-D23C76415842" /* ofxGuiGroup.cpp */; };
+		"56743D6B-383F-424F-9227-A9C1E8BB3700" /* ofxColorPicker.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "CF7916CB-425B-4CC0-BD32-D2055DA8DB3F" /* ofxColorPicker.cpp */; };
+		"598E978A-5723-4AB8-ACB0-9E2D4A28859A" /* ofxToggle.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "9D3DA674-367F-42EB-8306-27EF02FE812A" /* ofxToggle.cpp */; };
+		"5D260975-6D7B-4D08-B624-4176FDBA2D36" /* ofxPanel.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "104BAAD8-3739-4931-AF86-BDC57FAE7B55" /* ofxPanel.cpp */; };
+		"8A5BCF4B-23B3-4318-9C9E-8208A7132612" /* ofxLabel.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "01C95D49-CC2B-4498-B8A9-54697301D088" /* ofxLabel.cpp */; };
+		"8DF30689-8297-4BD6-B379-28E3B4D2BCAA" /* ofxInputField.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "E3A58DDE-FF9B-4720-A698-18C65C50793C" /* ofxInputField.cpp */; };
+		"9B29EDE7-39C2-4C13-BC13-A2F119C32B6B" /* ofxButton.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "4DABB583-527F-4223-AAA3-6EE1FA2F4B56" /* ofxButton.cpp */; };
+		D234CC5E2F663E0D0026B45E /* attractor.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D234CC5D2F663E0D0026B45E /* attractor.cpp */; };
+		D234CC612F663E270026B45E /* mover.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D234CC602F663E270026B45E /* mover.cpp */; };
+		E4B69E200A3A1BDC003C02F2 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E4B69E1D0A3A1BDC003C02F2 /* main.cpp */; };
+		E4B69E210A3A1BDC003C02F2 /* ofApp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E4B69E1E0A3A1BDC003C02F2 /* ofApp.cpp */; };
+		"F194074C-5352-4E80-AA32-667ED5E2130B" /* ofxSlider.cpp in Sources */ = {isa = PBXBuildFile; fileRef = "0BA100FD-E719-4674-92C4-90FFB3558A06" /* ofxSlider.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E4A5B60F29BAAAE400C2D356 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4C2427710CC5ABF004149E2 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		"01C95D49-CC2B-4498-B8A9-54697301D088" /* ofxLabel.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxLabel.cpp; sourceTree = "<group>"; };
+		"0BA100FD-E719-4674-92C4-90FFB3558A06" /* ofxSlider.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxSlider.cpp; sourceTree = "<group>"; };
+		"104BAAD8-3739-4931-AF86-BDC57FAE7B55" /* ofxPanel.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxPanel.cpp; sourceTree = "<group>"; };
+		191CD6FA2847E21E0085CBB6 /* of.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = of.entitlements; sourceTree = "<group>"; };
+		191EF70929D778A400F35F26 /* openFrameworks */ = {isa = PBXFileReference; lastKnownFileType = folder; name = openFrameworks; path = ../../../libs/openFrameworks; sourceTree = SOURCE_ROOT; };
+		"1CFE904C-AA6C-4791-B84B-0AA22A89AA17" /* ofxGuiUtils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxGuiUtils.h; sourceTree = "<group>"; };
+		"440D82A5-0661-4116-A72A-ED0F406D37B5" /* ofxSliderGroup.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxSliderGroup.h; sourceTree = "<group>"; };
+		"4CBBB761-1349-46DF-8610-2A0AE9BA1489" /* ofxGui.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxGui.h; sourceTree = "<group>"; };
+		"4DABB583-527F-4223-AAA3-6EE1FA2F4B56" /* ofxButton.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxButton.cpp; sourceTree = "<group>"; };
+		"66A15C02-0002-41AE-9599-8D0C5B9D7EF3" /* ofxToggle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxToggle.h; sourceTree = "<group>"; };
+		"6C56FD64-3D82-427D-95E5-A83EE47A421A" /* ofxLabel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxLabel.h; sourceTree = "<group>"; };
+		"7754ACDF-2BEA-497D-B6F5-5DD7ABF9BE2E" /* ofxBaseGui.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxBaseGui.cpp; sourceTree = "<group>"; };
+		"896500F7-D306-449A-BC0A-6ECD4892F692" /* ofxInputField.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxInputField.h; sourceTree = "<group>"; };
+		"96510092-F528-4C75-8C39-E3236240F438" /* ofxSliderGroup.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxSliderGroup.cpp; sourceTree = "<group>"; };
+		"9AC001E9-A0E5-4DA0-B0D4-0CFC6BF06082" /* ofxSlider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxSlider.h; sourceTree = "<group>"; };
+		"9D3DA674-367F-42EB-8306-27EF02FE812A" /* ofxToggle.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxToggle.cpp; sourceTree = "<group>"; };
+		"A5D781C3-C504-4B09-9BE9-6E0707491EBF" /* ofxGuiGroup.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxGuiGroup.h; sourceTree = "<group>"; };
+		"B148ABB1-0229-4243-B5D0-333F67B0ED8E" /* ofxButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxButton.h; sourceTree = "<group>"; };
+		"B6D1D01A-47BB-4487-A0F4-142AE1193DEF" /* data */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = folder; name = data; path = bin/data; sourceTree = SOURCE_ROOT; };
+		"CB6602C2-DF12-4E8A-9D5D-AA8315EEA4AE" /* ofxColorPicker.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxColorPicker.h; sourceTree = "<group>"; };
+		"CF7916CB-425B-4CC0-BD32-D2055DA8DB3F" /* ofxColorPicker.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxColorPicker.cpp; sourceTree = "<group>"; };
+		"D1673DC3-39B3-4014-BBB3-D23C76415842" /* ofxGuiGroup.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxGuiGroup.cpp; sourceTree = "<group>"; };
+		D234CC5C2F663E0D0026B45E /* attractor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = attractor.hpp; sourceTree = "<group>"; };
+		D234CC5D2F663E0D0026B45E /* attractor.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = attractor.cpp; sourceTree = "<group>"; };
+		D234CC5F2F663E270026B45E /* mover.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = mover.hpp; sourceTree = "<group>"; };
+		D234CC602F663E270026B45E /* mover.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = mover.cpp; sourceTree = "<group>"; };
+		"E3A58DDE-FF9B-4720-A698-18C65C50793C" /* ofxInputField.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ofxInputField.cpp; sourceTree = "<group>"; };
+		E4B69B5B0A3A1756003C02F2 /* GravitoneDebug.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GravitoneDebug.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4B69E1D0A3A1BDC003C02F2 /* main.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = main.cpp; path = src/main.cpp; sourceTree = SOURCE_ROOT; };
+		E4B69E1E0A3A1BDC003C02F2 /* ofApp.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ofApp.cpp; path = src/ofApp.cpp; sourceTree = SOURCE_ROOT; };
+		E4B69E1F0A3A1BDC003C02F2 /* ofApp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ofApp.h; path = src/ofApp.h; sourceTree = SOURCE_ROOT; };
+		E4B6FCAD0C3E899E008CF71C /* openFrameworks-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "openFrameworks-Info.plist"; sourceTree = "<group>"; };
+		E4EB6923138AFD0F00A09F29 /* Project.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+		"FA61234E-D52B-4F68-A0BF-3E46B4B6ACBD" /* ofxPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxPanel.h; sourceTree = "<group>"; };
+		"FFB3D3CA-90F5-4773-A46F-78A5077F7EAF" /* ofxBaseGui.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ofxBaseGui.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E4B69B590A3A1756003C02F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		"93ADBF1F-BBAE-48D3-A161-75EEFF6649BF" /* ofxGui */ = {
+			isa = PBXGroup;
+			children = (
+				"FB4127C9-F85E-47C7-988D-9184D601B427" /* src */,
+			);
+			path = ofxGui;
+			sourceTree = "<group>";
+		};
+		BB4B014C10F69532006C3DED /* addons */ = {
+			isa = PBXGroup;
+			children = (
+				"93ADBF1F-BBAE-48D3-A161-75EEFF6649BF" /* ofxGui */,
+			);
+			name = addons;
+			path = ../../../addons;
+			sourceTree = SOURCE_ROOT;
+		};
+		E4B69B4A0A3A1720003C02F2 = {
+			isa = PBXGroup;
+			children = (
+				191CD6FA2847E21E0085CBB6 /* of.entitlements */,
+				E4B6FCAD0C3E899E008CF71C /* openFrameworks-Info.plist */,
+				E4EB6923138AFD0F00A09F29 /* Project.xcconfig */,
+				E4B69E1C0A3A1BDC003C02F2 /* src */,
+				191EF70929D778A400F35F26 /* openFrameworks */,
+				BB4B014C10F69532006C3DED /* addons */,
+				E4B69B5B0A3A1756003C02F2 /* GravitoneDebug.app */,
+				"B6D1D01A-47BB-4487-A0F4-142AE1193DEF" /* data */,
+			);
+			sourceTree = "<group>";
+		};
+		E4B69E1C0A3A1BDC003C02F2 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				E4B69E1D0A3A1BDC003C02F2 /* main.cpp */,
+				E4B69E1E0A3A1BDC003C02F2 /* ofApp.cpp */,
+				E4B69E1F0A3A1BDC003C02F2 /* ofApp.h */,
+				D234CC5F2F663E270026B45E /* mover.hpp */,
+				D234CC602F663E270026B45E /* mover.cpp */,
+				D234CC5C2F663E0D0026B45E /* attractor.hpp */,
+				D234CC5D2F663E0D0026B45E /* attractor.cpp */,
+			);
+			path = src;
+			sourceTree = SOURCE_ROOT;
+		};
+		"FB4127C9-F85E-47C7-988D-9184D601B427" /* src */ = {
+			isa = PBXGroup;
+			children = (
+				"7754ACDF-2BEA-497D-B6F5-5DD7ABF9BE2E" /* ofxBaseGui.cpp */,
+				"FFB3D3CA-90F5-4773-A46F-78A5077F7EAF" /* ofxBaseGui.h */,
+				"4DABB583-527F-4223-AAA3-6EE1FA2F4B56" /* ofxButton.cpp */,
+				"B148ABB1-0229-4243-B5D0-333F67B0ED8E" /* ofxButton.h */,
+				"CF7916CB-425B-4CC0-BD32-D2055DA8DB3F" /* ofxColorPicker.cpp */,
+				"CB6602C2-DF12-4E8A-9D5D-AA8315EEA4AE" /* ofxColorPicker.h */,
+				"4CBBB761-1349-46DF-8610-2A0AE9BA1489" /* ofxGui.h */,
+				"D1673DC3-39B3-4014-BBB3-D23C76415842" /* ofxGuiGroup.cpp */,
+				"A5D781C3-C504-4B09-9BE9-6E0707491EBF" /* ofxGuiGroup.h */,
+				"1CFE904C-AA6C-4791-B84B-0AA22A89AA17" /* ofxGuiUtils.h */,
+				"E3A58DDE-FF9B-4720-A698-18C65C50793C" /* ofxInputField.cpp */,
+				"896500F7-D306-449A-BC0A-6ECD4892F692" /* ofxInputField.h */,
+				"01C95D49-CC2B-4498-B8A9-54697301D088" /* ofxLabel.cpp */,
+				"6C56FD64-3D82-427D-95E5-A83EE47A421A" /* ofxLabel.h */,
+				"104BAAD8-3739-4931-AF86-BDC57FAE7B55" /* ofxPanel.cpp */,
+				"FA61234E-D52B-4F68-A0BF-3E46B4B6ACBD" /* ofxPanel.h */,
+				"0BA100FD-E719-4674-92C4-90FFB3558A06" /* ofxSlider.cpp */,
+				"9AC001E9-A0E5-4DA0-B0D4-0CFC6BF06082" /* ofxSlider.h */,
+				"96510092-F528-4C75-8C39-E3236240F438" /* ofxSliderGroup.cpp */,
+				"440D82A5-0661-4116-A72A-ED0F406D37B5" /* ofxSliderGroup.h */,
+				"9D3DA674-367F-42EB-8306-27EF02FE812A" /* ofxToggle.cpp */,
+				"66A15C02-0002-41AE-9599-8D0C5B9D7EF3" /* ofxToggle.h */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E4B69B5A0A3A1756003C02F2 /* Gravitone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E4B69B5F0A3A1757003C02F2 /* Build configuration list for PBXNativeTarget "Gravitone" */;
+			buildPhases = (
+				E42962A92163ECCD00A6A9E2 /* Run Script — Compile OF */,
+				E4B69B580A3A1756003C02F2 /* Sources */,
+				E4B69B590A3A1756003C02F2 /* Frameworks */,
+				E4C2427710CC5ABF004149E2 /* CopyFiles */,
+				E4A5B60F29BAAAE400C2D356 /* CopyFiles */,
+				19B789C429E5AB4A0082E9B8 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Gravitone;
+			productName = myOFApp;
+			productReference = E4B69B5B0A3A1756003C02F2 /* GravitoneDebug.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E4B69B4C0A3A1720003C02F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = E4B69B4D0A3A1720003C02F2 /* Build configuration list for PBXProject "Gravitone" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E4B69B4A0A3A1720003C02F2;
+			productRefGroup = E4B69B4A0A3A1720003C02F2;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E4B69B5A0A3A1756003C02F2 /* Gravitone */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		19B789C429E5AB4A0082E9B8 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$OF_PATH/scripts/osx/xcode_project.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E42962A92163ECCD00A6A9E2 /* Run Script — Compile OF */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Run Script — Compile OF";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "$OF_CORE_BUILD_COMMAND\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E4B69B580A3A1756003C02F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4B69E200A3A1BDC003C02F2 /* main.cpp in Sources */,
+				E4B69E210A3A1BDC003C02F2 /* ofApp.cpp in Sources */,
+				"10A71FDB-9A28-428B-A7D9-A9707CB29ADA" /* ofxBaseGui.cpp in Sources */,
+				D234CC612F663E270026B45E /* mover.cpp in Sources */,
+				D234CC5E2F663E0D0026B45E /* attractor.cpp in Sources */,
+				"9B29EDE7-39C2-4C13-BC13-A2F119C32B6B" /* ofxButton.cpp in Sources */,
+				"56743D6B-383F-424F-9227-A9C1E8BB3700" /* ofxColorPicker.cpp in Sources */,
+				"34C5F669-745F-4DC5-A5F4-1223CC6CB8D5" /* ofxGuiGroup.cpp in Sources */,
+				"8DF30689-8297-4BD6-B379-28E3B4D2BCAA" /* ofxInputField.cpp in Sources */,
+				"8A5BCF4B-23B3-4318-9C9E-8208A7132612" /* ofxLabel.cpp in Sources */,
+				"5D260975-6D7B-4D08-B624-4176FDBA2D36" /* ofxPanel.cpp in Sources */,
+				"F194074C-5352-4E80-AA32-667ED5E2130B" /* ofxSlider.cpp in Sources */,
+				"31CA66EB-9D2E-44A3-B95B-4C965690DB10" /* ofxSliderGroup.cpp in Sources */,
+				"598E978A-5723-4AB8-ACB0-9E2D4A28859A" /* ofxToggle.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E4B69B4E0A3A1720003C02F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4EB6923138AFD0F00A09F29 /* Project.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = of.entitlements;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_UNUSED_VARIABLE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(OF_CORE_HEADERS)",
+					src,
+				);
+				OTHER_CPLUSPLUSFLAGS = "-D__MACOSX_CORE__";
+			};
+			name = Debug;
+		};
+		E4B69B4F0A3A1720003C02F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4EB6923138AFD0F00A09F29 /* Project.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = of.entitlements;
+				COPY_PHASE_STRIP = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_UNROLL_LOOPS = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(OF_CORE_HEADERS)",
+					src,
+				);
+				OTHER_CPLUSPLUSFLAGS = "-D__MACOSX_CORE__";
+			};
+			name = Release;
+		};
+		E4B69B600A3A1757003C02F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4EB6923138AFD0F00A09F29 /* Project.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_DYNAMIC_NO_PIC = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(OF_CORE_HEADERS)",
+					src,
+					../../../addons/ofxGui/src,
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				OTHER_LDFLAGS = (
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_DEBUG)",
+				);
+			};
+			name = Debug;
+		};
+		E4B69B610A3A1757003C02F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4EB6923138AFD0F00A09F29 /* Project.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				COPY_PHASE_STRIP = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = (
+					"$(OF_CORE_HEADERS)",
+					src,
+					../../../addons/ofxGui/src,
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				OTHER_LDFLAGS = (
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_RELEASE)",
+				);
+				baseConfigurationReference = E4EB6923138AFD0F00A09F29;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E4B69B4D0A3A1720003C02F2 /* Build configuration list for PBXProject "Gravitone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4B69B4E0A3A1720003C02F2 /* Debug */,
+				E4B69B4F0A3A1720003C02F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E4B69B5F0A3A1757003C02F2 /* Build configuration list for PBXNativeTarget "Gravitone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4B69B600A3A1757003C02F2 /* Debug */,
+				E4B69B610A3A1757003C02F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E4B69B4C0A3A1720003C02F2 /* Project object */;
+}
